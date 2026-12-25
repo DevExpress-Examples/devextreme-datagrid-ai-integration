@@ -39,11 +39,11 @@ AIIntegrationServer/
 
 ### POST /api/ai/grid-column
 
-Runs chat completions for AI columns. Uses a `0.7` temperature value.
+Runs chat completions for AI columns.
 
 ### POST /api/ai/assistant
 
-Runs chat completions for the AI assistant. Uses a `0.0` temperature value. Returns responses in JSON schemas (specified in a request `responseSchema` parameter). If `responseSchema` is not specified, returns dynamic JSON responses.
+Runs chat completions for the AI assistant. Returns responses in JSON schemas (specified in a request `responseSchema` parameter). If `responseSchema` is not specified, returns dynamic JSON responses.
 
 **Request Body (application/json):**
 

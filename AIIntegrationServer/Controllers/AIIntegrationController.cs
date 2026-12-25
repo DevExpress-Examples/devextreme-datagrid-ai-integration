@@ -16,7 +16,7 @@ public class AiIntegrationController(
         CancellationToken cancellationToken)
         => RunAsync(
             request,
-            new ChatOptions { Temperature = 0.7f },
+            new ChatOptions(),
             "AI column request failed",
             cancellationToken);
 
@@ -28,7 +28,6 @@ public class AiIntegrationController(
             request,
             new ChatOptions
             {
-                Temperature = 0.0f,
                 ResponseFormat = BuildAssistantResponseFormat(request.Data),
             },
             "AI assistant request failed",
