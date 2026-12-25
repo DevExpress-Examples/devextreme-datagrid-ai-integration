@@ -13,7 +13,7 @@ import DataGrid, {
 import type { ButtonGroupTypes } from 'devextreme-react/button-group';
 import type { ChatTypes } from 'devextreme-react/chat';
 import type dxChat from 'devextreme/ui/chat';
-import 'devextreme/dist/css/dx.fluent.blue.light.css';
+import 'devextreme/dist/css/dx.fluent-next.blue.light.css';
 import './App.css';
 
 import AIService from './service';
